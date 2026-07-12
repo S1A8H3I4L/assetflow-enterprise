@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --scrollbar-thumb: #14131A;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-bone text-ink font-body antialiased;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(20,19,26,0.08) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+::selection {
+  background: #14131A;
+  color: #F5F3EE;
+}
+
+/* Neo-brutalist building blocks, reused across pages */
+.brut-card {
+  @apply bg-panel border-3 border-ink rounded-none shadow-brut;
+}
+
+.brut-panel {
+  @apply bg-panel border-3 border-ink rounded-md shadow-brut;
+}
+
+.brut-btn {
+  @apply inline-flex items-center justify-center gap-2 font-heading font-bold uppercase tracking-wide text-sm
+         border-3 border-ink px-4 py-2.5 shadow-brut-sm
+         transition-all duration-100 ease-out
+         active:translate-x-[3px] active:translate-y-[3px] active:shadow-none
+         disabled:opacity-40 disabled:pointer-events-none;
+}
+
+.brut-btn-primary {
+  @apply brut-btn bg-violet text-white hover:bg-violet-dark;
+}
+
+.brut-btn-secondary {
+  @apply brut-btn bg-white text-ink hover:bg-bone;
+}
+
+.brut-btn-danger {
+  @apply brut-btn bg-coral text-white hover:bg-coral-dark;
+}
+
+.brut-btn-teal {
+  @apply brut-btn bg-teal text-ink hover:bg-teal-dark hover:text-white;
+}
+
+.brut-input {
+  @apply w-full border-3 border-ink bg-white px-3 py-2 font-body text-sm
+         focus:outline-none focus:ring-4 focus:ring-violet-light
+         placeholder:text-ink/40;
+}
+
+.brut-badge {
+  @apply inline-flex items-center gap-1.5 border-2 border-ink px-2.5 py-1 text-xs font-heading font-bold uppercase tracking-wide;
+}
+
+.brut-tag {
+  @apply font-mono text-xs font-bold tracking-tight;
+}
+
+.section-title {
+  @apply font-display text-2xl md:text-3xl uppercase tracking-tight leading-none;
+}
