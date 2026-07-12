@@ -506,4 +506,4 @@ This project is developed for educational and demonstration purposes.
 
 ---
 
-# ⭐ Built with modern technologies to simplify enterprise asset management.
+⭐ Built with modern technologies to simplify enterprise asset management.
